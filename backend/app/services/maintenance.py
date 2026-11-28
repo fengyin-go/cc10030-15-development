@@ -8,7 +8,7 @@ class MaintenanceService(BaseModuleService):
     MODULE = "maintenance"
     ENTITY = "保养记录"
     OPERATION_TERM = "核验保养"
-    LIST_FIELDS = ["船舶编号", "保养项目", "保养周期", "上次保养", "下次保养", "负责人员", "保养状态", "备注说明"]
+    LIST_FIELDS = ["船舶编号", "保养项目", "保养周期", "上次保养", "下次保养", "负责人员", "保养状态", "影响范围", "备注说明"]
     REQUIRED_FIELDS = ["船舶编号", "保养项目", "保养周期"]
     STATUS_ORDER = ["草稿", "待核验", "已核验", "已逾期"]
     ACTION_RULES = {"核验保养": "已核验", "调整周期": "待核验", "标记逾期": "已逾期"}
